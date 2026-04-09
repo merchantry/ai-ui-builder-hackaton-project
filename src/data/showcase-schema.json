@@ -1,0 +1,105 @@
+{
+  "elements": [
+    {
+      "type": "text",
+      "content": "Here's a quick preview of the available UI components you can use throughout this app:"
+    },
+    {
+      "type": "section",
+      "heading": "Buttons",
+      "layout": "row",
+      "children": [
+        { "type": "button", "label": "Default" },
+        { "type": "button", "label": "Secondary", "variant": "secondary" },
+        { "type": "button", "label": "Outline", "variant": "outline" }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Link Button",
+      "layout": "row",
+      "children": [
+        {
+          "type": "link-button",
+          "label": "Go to Home",
+          "href": "/",
+          "variant": "link"
+        },
+        {
+          "type": "link-button",
+          "label": "Next.js Docs ↗",
+          "href": "https://nextjs.org",
+          "variant": "outline",
+          "external": true
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Text Input",
+      "layout": "column",
+      "children": [
+        {
+          "type": "text-input",
+          "id": "username",
+          "label": "Username",
+          "placeholder": "Enter your username",
+          "hint": "Must be at least 3 characters."
+        },
+        {
+          "type": "text-input",
+          "id": "email",
+          "label": "Email (error state)",
+          "placeholder": "you@example.com",
+          "defaultValue": "not-an-email",
+          "hint": "Please enter a valid email address."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Number Input",
+      "layout": "column",
+      "children": [
+        {
+          "type": "number-input",
+          "id": "quantity",
+          "label": "Quantity",
+          "placeholder": "0",
+          "min": 0,
+          "max": 999,
+          "hint": "Enter a value between 0 and 999."
+        }
+      ]
+    },
+    {
+      "type": "section",
+      "heading": "Switch",
+      "layout": "column",
+      "children": [
+        {
+          "type": "switch",
+          "id": "notifications",
+          "label": "Email notifications",
+          "description": "Receive updates about your account activity.",
+          "defaultChecked": true
+        },
+        {
+          "type": "switch",
+          "id": "dark-mode",
+          "label": "Dark mode",
+          "description": "Switch the interface to a dark colour scheme.",
+          "defaultChecked": false
+        },
+        {
+          "type": "switch",
+          "id": "disabled-option",
+          "label": "Disabled option",
+          "description": "This toggle cannot be changed.",
+          "defaultChecked": false,
+          "disabled": true
+        }
+      ]
+    }
+  ]
+}
